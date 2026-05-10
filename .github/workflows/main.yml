@@ -1,0 +1,12 @@
+name: Wake Up Bot
+on:
+  schedule:
+    - cron: '*/40 * * * *' # يشتغل كل 40 دقيقة
+  workflow_dispatch:
+
+jobs:
+  wake-up:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Visit Bot URL
+        run: curl -I https://abbaskhaled-tikbot.hf.space
